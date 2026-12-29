@@ -1,0 +1,17 @@
+# Maven build output
+target/
+
+# Logs and JVM crash dumps
+logs/
+*.log
+hs_err_pid*
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
